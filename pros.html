@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FenUp — Espace Professionnels</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container row between center">
+    <a class="brand" href="index.html"><img class="logo" src="logo-fenup.svg" alt="FenUp" width="132" height="28"></a>
+    <nav class="nav">
+      <a href="index.html#devis">Clients</a>
+      <a href="pros.html" class="btn small">Inscription Pro</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1>Espace Professionnels</h1>
+    <p class="lead">Rejoignez FenUp — gagnez plus de chantiers, sans prospection (Île‑de‑France).</p>
+
+    <div class="cards grid-3">
+      <div class="card"><h3>Chantiers qualifiés</h3><p>Demandes détaillées (ville, quantités, matériaux) + photos.</p></div>
+      <div class="card"><h3>Liberté & transparence</h3><p>Enchères inversées, vous proposez votre meilleur prix.</p></div>
+      <div class="card"><h3>Paiement sécurisé</h3><p>Escrow par jalons (commande, livraison, pose, réception).</p></div>
+    </div>
+
+    <h2>Inscription gratuite (lancement)</h2>
+    <form name="inscription-pro" class="card form" data-netlify="true">
+      <input type="hidden" name="form-name" value="inscription-pro">
+      <label>Entreprise / Nom commercial
+        <input type="text" name="company" required>
+      </label>
+      <label>SIRET
+        <input type="text" name="siret" required>
+      </label>
+      <label>Contact (Prénom Nom)
+        <input type="text" name="contact" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Téléphone
+        <input type="tel" name="phone" required>
+      </label>
+      <label>Zones couvertes
+        <input type="text" name="zones" placeholder="ex : IDF, 78-95-92">
+      </label>
+      <label>Spécialités
+        <input type="text" name="skills" placeholder="Fenêtres PVC/ALU, volets, portes">
+      </label>
+      <label class="checkbox">
+        <input type="checkbox" required> J’accepte d’être contacté pour des opportunités de chantiers (RGPD).
+      </label>
+      <button type="submit" class="btn primary">S’inscrire</button>
+      <p class="mini">Vos données ne sont utilisées que pour la mise en relation.</p>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container row between center">
+    <p>© <span id="year"></span> FenUp</p>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

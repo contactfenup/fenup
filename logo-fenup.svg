@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="46" viewBox="0 0 220 46">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#g)">
+    <rect x="2" y="6" width="34" height="34" rx="8"/>
+    <path d="M8 12h22v22H8zM12 16v14h8V16h-8zm12 0v14h8V16h-8z" fill="#fff"/>
+  </g>
+  <text x="48" y="31" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b132b">FenUp</text>
+</svg>

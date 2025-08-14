@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales & RGPD — FenUp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container row between center">
+    <a class="brand" href="index.html"><img class="logo" src="logo-fenup.svg" alt="FenUp" width="132" height="28"></a>
+    <nav class="nav">
+      <a href="index.html#devis">Devis</a>
+      <a href="pros.html">Espace Pros</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1>Mentions légales & Politique de confidentialité</h1>
+    <h2>Éditeur</h2>
+    <p>FenUp — (à compléter : SIRET, adresse, contact@fenup.fr)</p>
+    <h2>Données personnelles</h2>
+    <p id="privacy">Les informations collectées via les formulaires sont utilisées pour répondre aux demandes et organiser la mise en relation. Conformément au RGPD, vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à contact@fenup.fr.</p>
+    <h2>Cookies</h2>
+    <p>Ce site utilise uniquement des cookies techniques. Aucun cookie publicitaire tiers n’est déposé sans votre consentement.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container row between center">
+    <p>© <span id="year"></span> FenUp — 2025-08-14</p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

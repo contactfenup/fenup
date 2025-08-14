@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FenUp — Changez vos fenêtres au meilleur prix, en toute confiance</title>
+  <meta name="description" content="FenUp facilite le remplacement de vos fenêtres, portes et volets. Devis clair en 24h, pose soignée, garanties pro.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container row between center">
+    <a class="brand" href="index.html">
+      <img class="logo" src="logo-fenup.svg" alt="FenUp" width="132" height="28">
+    </a>
+    <nav class="nav">
+      <a href="pros.html">Espace Pros</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#avis">Avis</a>
+      <a href="mentions.html">Mentions</a>
+      <a href="#devis" class="btn small">Devis gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container grid-2">
+      <div>
+        <h1>Changez vos fenêtres au meilleur prix,<br> en toute confiance</h1>
+        <p class="lead">Devis clair sous 24h • Poseurs qualifiés • Garanties professionnelles</p>
+        <ul class="bullets">
+          <li>🔒 Paiement sécurisé & garanties</li>
+          <li>🛠️ Pose soignée (dépose totale ou rénovation)</li>
+          <li>⚡ Délais rapides</li>
+        </ul>
+        <a href="#devis" class="btn primary">Obtenir mon devis</a>
+        <p class="mini">Réponse rapide, sans engagement.</p>
+      </div>
+
+      <!-- Multi-step form -->
+      <form id="devis" class="card form" name="devis-fenup" data-netlify="true">
+        <input type="hidden" name="form-name" value="devis-fenup">
+        <h2>Devis gratuit</h2>
+
+        <div class="steps">
+          <div class="step active" data-step="1">
+            <label>Ville du chantier
+              <input type="text" name="city" required>
+            </label>
+            <label>Type de projet
+              <select name="project_type" required>
+                <option value="fenetres">Remplacement de fenêtres</option>
+                <option value="portes">Porte d'entrée / porte-fenêtre</option>
+                <option value="volets">Volets roulants/battants</option>
+                <option value="mixte">Mixte</option>
+              </select>
+            </label>
+            <label>Nombre d'ouvertures
+              <input type="number" min="1" name="qty" placeholder="ex : 4" required>
+            </label>
+            <div class="row between">
+              <button type="button" class="btn small" data-next>Suivant</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <label>Matériau souhaité
+              <select name="material" required>
+                <option>PVC</option>
+                <option>Aluminium</option>
+                <option>Bois</option>
+                <option>À conseiller</option>
+              </select>
+            </label>
+            <label>Type de pose
+              <select name="pose" required>
+                <option>Dépose totale</option>
+                <option>Rénovation</option>
+                <option>À déterminer</option>
+              </select>
+            </label>
+            <label>Fenêtres standard ? (ex: 115x120)
+              <input type="text" name="dimensions" placeholder="Indiquez dimensions si connues">
+            </label>
+            <div class="row between">
+              <button type="button" class="btn small" data-prev>Retour</button>
+              <button type="button" class="btn small" data-next>Suivant</button>
+            </div>
+          </div>
+
+          <div class="step" data-step="3">
+            <label>Prénom et nom
+              <input type="text" name="name" required>
+            </label>
+            <label>Téléphone
+              <input type="tel" name="phone" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Lien vers photos (Drive/Dropbox) — optionnel
+              <input type="url" name="photos" placeholder="https://...">
+            </label>
+            <label>Précisions
+              <textarea name="message" rows="4" placeholder="Ex : 4 fenêtres 115x120, 1 porte-fenêtre 215x90, PVC blanc."></textarea>
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" required name="rgpd"> J'accepte d'être contacté·e au sujet de ma demande (RGPD).
+            </label>
+            <div class="row between">
+              <button type="button" class="btn small" data-prev>Retour</button>
+              <button type="submit" class="btn primary">Envoyer ma demande</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="mini center">En cliquant, vous acceptez notre <a href="mentions.html#privacy">Politique de confidentialité</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="realisations" class="section alt">
+    <div class="container">
+      <h2>Réalisations</h2>
+      <div class="grid-3 gallery">
+        <img src="https://picsum.photos/seed/fu11/640/420" alt="Pose fenêtre FenUp">
+        <img src="https://picsum.photos/seed/fu22/640/420" alt="Porte d'entrée FenUp">
+        <img src="https://picsum.photos/seed/fu33/640/420" alt="Volets FenUp">
+      </div>
+    </div>
+  </section>
+
+  <section id="avis" class="section">
+    <div class="container">
+      <h2>Avis clients</h2>
+      <div class="cards grid-3">
+        <div class="card"><p>« Sérieux du devis à la réception. »</p><p class="mini">— Thibaut W., Poissy</p></div>
+        <div class="card"><p>« Très bons conseils techniques. »</p><p class="mini">— Fabrice R., Andrésy</p></div>
+        <div class="card"><p>« Pose soignée et délais tenus. »</p><p class="mini">— JF J., Maisons‑Laffitte</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container row between center">
+    <p>© <span id="year"></span> FenUp — <a href="mentions.html">Mentions légales & RGPD</a></p>
+    <a href="#devis" class="btn small">Devis rapide</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
